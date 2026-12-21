@@ -1,0 +1,34 @@
+************************************************************
+  Välkommen till mitt RECON-skript för Linux-miljö
+  Körs av: kali | Datum: Mon Dec 21 01:12:44 PM EST 2026
+************************************************************
+
+[+] 1. SYSTEMINFORMATION (OS & Kernel)
+Linux kali 7.1.5+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.1.5-1kali1 (2026-07-29) x86_64 GNU/Linux
+PRETTY_NAME="Kali GNU/Linux Rolling"
+
+[+] 2. ANVÄNDARE & BEHÖRIGHETER
+uid=1000(kali) gid=1000(kali) groups=1000(kali),4(adm),20(dialout),24(cdrom),25(floppy),27(sudo),29(audio),30(dip),44(video),46(plugdev),100(users),101(scanner),111(wireshark),115(kaboxer),981(bluetooth),989(netdev),999(lpadmin)
+lightdm  seat0        2026-12-21 13:08 (:0)
+
+[+] 3. HÅRDVARA (CPU & RAM)
+Model name:                              12th Gen Intel(R) Core(TM) i5-1235U
+               total        used        free      shared  buff/cache   available
+Mem:           3.9Gi       994Mi       1.8Gi        18Mi       1.3Gi       2.9Gi
+Swap:          953Mi        24Mi       929Mi
+
+[+] 4. LAGRINGSUTRYMME
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda2        78G   17G   58G  22% /
+
+[+] 5. NÄTVERK & IP-ADRESSER
+172.21.29.179 
+default via 172.21.16.1 dev eth0 proto dhcp src 172.21.29.179 metric 100 
+
+[+] 6. AKTIVA PROCESSER (TOPP 5)
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        5837  0.0  2.8 672068 113968 tty7    Ssl+ 13:08   0:00 /usr/lib/xorg/Xorg :0 -seat seat0 -auth /var/run/lightdm/root/:0 -nolisten tcp vt7 -novtswitch
+lightdm     5854  0.1  2.6 1370272 105788 ?      Ssl  13:08   0:00 /usr/sbin/lightdm-gtk-greeter
+kali         970  0.8  2.5 343244 101136 ?       Sl   13:02   0:05 /usr/lib/xorg/Xorg :1 -auth .Xauthority -config xrdp/xorg.conf -noreset -nolisten tcp -logfile .xorgxrdp.%s.log
+kali         993  0.0  2.3 989516 94716 ?        Sl   13:02   0:00 xfce4-session
+kali        6118  0.1  1.6 662648 67128 ?        Sl   13:08   0:00 /usr/bin/qterminal
