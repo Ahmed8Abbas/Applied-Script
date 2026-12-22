@@ -12,3 +12,5 @@ chmod +x script.sh
 ## Exempel på utdata
 
 ![Skärmdump](dump.png)
+
+## Säkerhetskontroller (LinPEAS)
