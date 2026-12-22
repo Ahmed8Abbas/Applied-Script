@@ -29,3 +29,4 @@ ps aux --sort=-%mem | head -n 6
 
 [+] SÄKERHETSKONTROLL (PrivEsc)
 # Hämtat från LinPEAS: Sök efter SUID-binärer
+echo "SUID-filer:"; find / -perm -4000 2>/dev/null
