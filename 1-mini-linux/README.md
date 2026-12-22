@@ -15,3 +15,5 @@ chmod +x script.sh
 
 ## Säkerhetskontroller (LinPEAS)
 Följande kommandon har hämtats och anpassats från [LinPEAS (PEASS-ng)](https://github.com):
+- `find / -perm -4000 2>/dev/null` (Identifierar SUID-binärer)
+- `find /etc -writable -type f 2>/dev/null` (Identifierar skrivbara konfigurationsfiler)
