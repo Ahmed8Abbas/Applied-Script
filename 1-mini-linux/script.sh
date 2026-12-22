@@ -28,3 +28,4 @@ echo -e "\n[+] 6. AKTIVA PROCESSER (TOPP 5)"
 ps aux --sort=-%mem | head -n 6
 
 [+] SÄKERHETSKONTROLL (PrivEsc)
+# Hämtat från LinPEAS: Sök efter SUID-binärer
