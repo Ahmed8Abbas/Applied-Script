@@ -14,3 +14,4 @@ chmod +x script.sh
 ![Skärmdump](dump.png)
 
 ## Säkerhetskontroller (LinPEAS)
+Följande kommandon har hämtats och anpassats från [LinPEAS (PEASS-ng)](https://github.com):
