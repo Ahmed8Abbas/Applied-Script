@@ -15,4 +15,7 @@
 ```
 
 ## Pwned-bevis (Labbpartner)
-*(Här läggs skärmdumpen `pwned.png` in via Pull Request)*
+
+All 10 password hashes cracked using Hashcat!
+
+![Pwned](pwned.png)
